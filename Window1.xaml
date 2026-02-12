@@ -1,0 +1,46 @@
+﻿<Window x:Class="EasyFatWpf.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EasyFatWpf"
+        mc:Ignorable="d"
+        Title="Easy Fat App - Fattura" Height="780" Width="1024">
+    <ScrollViewer Height="780" Width="820" VerticalAlignment="Top" HorizontalAlignment="Left">
+        <Canvas Height="1160" Width="800" Margin="0,0,200,0">
+            <TextBlock x:Name="TXintesta1" Canvas.Left="10" TextWrapping="Wrap" Canvas.Top="10" FontSize="36" HorizontalAlignment="Left" VerticalAlignment="Center" Width="780" TextAlignment="Center"><Run Text="Intestazione"/><Run Text=" Cliente"/></TextBlock>
+            <TextBlock x:Name="TXintesta2" Canvas.Left="10" TextWrapping="Wrap" Canvas.Top="58" FontSize="20" Width="780" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"><Run Text="Intestazione"/><Run Text=" Cliente"/></TextBlock>
+            <TextBlock x:Name="TXintesta3" Canvas.Left="10" TextWrapping="Wrap" Canvas.Top="90" FontSize="20" Width="780" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"><Run Text="Intestazione"/><Run Text=" Cliente"/></TextBlock>
+            <TextBlock x:Name="TXintesta4" Canvas.Left="10" TextWrapping="Wrap" Canvas.Top="122" FontSize="20" Width="780" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"><Run Text="Intestazione"/><Run Text=" Cliente"/></TextBlock>
+            <ComboBox x:Name="CBClie" Canvas.Left="10" Canvas.Top="152" Width="414" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="18"/>
+            <ComboBox x:Name="CBTipoDoc" Canvas.Left="466" Canvas.Top="196" Width="177" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <TextBox x:Name="TBNumFat" Canvas.Left="661" TextWrapping="Wrap" Text="TextBox" Canvas.Top="196" Width="118" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="label1" Content="Del" Canvas.Left="591" Canvas.Top="231" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <TextBox x:Name="TBDataFat" Canvas.Left="661" TextWrapping="Wrap" Text="12/12/2025" Canvas.Top="239" Width="118" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Rectangle Height="175" Canvas.Left="10" Stroke="#FF020000" Canvas.Top="189" Width="414" Fill="#FFE7E6E6" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+            <Label x:Name="label2" Content="Spett.le" Canvas.Left="10" Canvas.Top="197" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <TextBox x:Name="TBCliNome" Canvas.Left="10" TextWrapping="Wrap" Text="TextBox" Canvas.Top="231" Width="414" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBCliInd1" Canvas.Left="10" TextWrapping="Wrap" Text="TextBox" Canvas.Top="262" Width="414" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+            <TextBox x:Name="TBCliInd2" Canvas.Left="10" TextWrapping="Wrap" Text="TextBox" Canvas.Top="293" Width="414" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+            <TextBox x:Name="TBCliInd3" Canvas.Left="10" TextWrapping="Wrap" Text="TextBox" Canvas.Top="324" Width="414" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+            <Label x:Name="label3" Content="DESCRIZIONE" Canvas.Left="10" Canvas.Top="390" FontSize="16" HorizontalAlignment="Left" VerticalAlignment="Center" Width="437" Height="54" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="#FFE7E6E6" BorderBrush="Black" FontWeight="Bold"/>
+            <Label x:Name="label4" Content="Q.ta" Canvas.Left="447" Canvas.Top="390" FontSize="16" Width="80" Height="54" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="#FFE7E6E6" BorderBrush="Black" HorizontalAlignment="Left" VerticalAlignment="Center" FontWeight="Bold"/>
+            <Label x:Name="label5" Content="Prezzo" Canvas.Left="527" Canvas.Top="390" FontSize="16" Width="100" Height="33" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="#FFE7E6E6" BorderBrush="Black" HorizontalAlignment="Left" VerticalAlignment="Center" FontWeight="Bold" RenderTransformOrigin="0.54,0.486"/>
+            <Label x:Name="label6" Content="Unitario" Canvas.Left="527" Canvas.Top="416" FontSize="16" Width="100" Height="30" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="#FFE7E6E6" BorderBrush="Black" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="label7" Content="Importo" Canvas.Left="627" Canvas.Top="390" FontSize="16" Width="102" Height="54" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="#FFE7E6E6" BorderBrush="Black" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <Label x:Name="label8" Content="IVA" Canvas.Left="729" Canvas.Top="390" FontSize="16" Width="50" Height="54" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="#FFE7E6E6" BorderBrush="Black" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <Rectangle Height="56" Canvas.Left="10" Stroke="Black" Canvas.Top="390" Width="437" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <Rectangle Height="56" Canvas.Left="447" Stroke="Black" Canvas.Top="390" Width="80" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <Rectangle Height="56" Canvas.Left="527" Stroke="Black" Canvas.Top="390" Width="95" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <Rectangle Height="56" Canvas.Left="622" Stroke="Black" Canvas.Top="390" Width="107" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <Rectangle Height="56" Canvas.Left="729" Stroke="Black" Canvas.Top="390" Width="50" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBDescR1" Canvas.Left="10" TextWrapping="Wrap" Text="TextBox" Canvas.Top="451" Width="437" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBUMR1" Canvas.Left="447" TextWrapping="Wrap" Text="Kg" Canvas.Top="451" Width="27" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBQtaR1" PreviewTextInput="NumberValidationTextBox" Canvas.Left="474" TextWrapping="Wrap" Text="" Canvas.Top="451" Width="53" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBPrUnR1" PreviewTextInput="NumberValidationTextBox" Canvas.Left="527" TextWrapping="Wrap" Text="" Canvas.Top="451" Width="95" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBImpoR1" PreviewTextInput="NumberValidationTextBox" Canvas.Left="622" TextWrapping="Wrap" Text="" Canvas.Top="451" Width="107" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+            <TextBox x:Name="TBIVAR1" PreviewTextInput="NumberValidationTextBox" Canvas.Left="729" TextWrapping="Wrap" Text="" Canvas.Top="451" Width="50" FontSize="18" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+        </Canvas>
+    </ScrollViewer>
+</Window>
